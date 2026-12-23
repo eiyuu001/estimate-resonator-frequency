@@ -4,11 +4,13 @@ from bare_shift import (
     ConfigBareShiftBoundaryEstimator,
     HighFrequencyStrengthBareShiftBoundaryEstimator,
 )
+from bare_shift_elbow import ElbowHighFrequencyStrengthBareShiftBoundaryEstimator
 
 
 estimators: dict[str, Type[BareShiftBoundaryEstimator]] = {
     'config': ConfigBareShiftBoundaryEstimator,
     'high_frequency_strength': HighFrequencyStrengthBareShiftBoundaryEstimator,
+    'high_frequency_strength_elbow': ElbowHighFrequencyStrengthBareShiftBoundaryEstimator,
 }
 
 
